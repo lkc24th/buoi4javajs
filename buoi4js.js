@@ -1,7 +1,7 @@
-// Bài 1:
+//Bài 1:
   let so = Number(prompt("Nhập vào một số nguyên"));
   if (so > 0) {
-    console.log(so + ":Là số dương");
+    console.log(so + ":là số dương");
   } else if (so < 0) {
     console.log(so + ":Là số âm");
   } else {
@@ -9,7 +9,7 @@
   }
   console.log("");
 
-//   Bài 2:
+//Bài 2:
   let age = Number(prompt("Nhập vào số tuổi"));
   if (age < 18 && age > 0){
   console.log(age + ":Trẻ em");
@@ -22,12 +22,12 @@
   }
   console.log("");
 
-//   Bài 3:
+//Bài 3:
   let year = Number(prompt("Nhập vào năm:"));
   if (( year > 0 && (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0)) {
-    console.log("Là năm nhuận");
+    console.log(year + ":Là năm nhuận");
   }else{
-    console.log("Là năm không nhuận");
+    console.log(year + ":Là năm không nhuận");
   }
   console.log("");
 
@@ -62,27 +62,28 @@
 //Bài 5:
 let diem = prompt("Nhập điểm số:");
 if (diem >= 90) {
-    console.log("Giỏi");
+    console.log(diem + ":Giỏi");
 } else if (diem >= 70){
-    console.log("Khá");
+    console.log(diem + ":Khá");
 } else if (diem >= 50) {
-    console.log("Trung bình");
+    console.log(diem + "+Trung bình");
 }else {
-    console.log("Yếu");
+    console.log(diem + ":Yếu");
 }
 console.log("");
 
-// Bài 6:
+//Bài 6:
 let num = Number(prompt("Nhập số nguyên bất kì:"));
-let kq = (num % 2 === 0 )?console.log("Là số chẵn") : console.log("Là số lẻ");
+let kq = (num % 2 === 0 )?console.log(num + ":Là số chẵn") : console.log(num + ":Là số lẻ");
 console.log("");
 
-// //Bài 7:
+//Bài 7:
 let tinhtrang = prompt("Nhập tình trạng mưa hay không mưa:");
 let nhietdo = prompt("Nhập nhiệt độ:");
-let kq1 = (tinhtrang === "không mưa" && nhietdo>25)?console.log("Đi chơi") : (tinhtrang === "mưa" && nhietdo <= 25)?console.log("Ở nhà") : console.log("Không hợp lệ");
+let kq1 = (tinhtrang === "không mưa" && nhietdo > 25)?console.log("Đi chơi") : (tinhtrang === "mưa" && nhietdo <= 25)?console.log("Ở nhà") : console.log("Không hợp lệ");
+console.log("");
 
-// //Bài 8:
+//Bài 8:
 let ngay = prompt("Nhập ngày trong tuần theo số từ 1-6");
 switch (ngay) {
     case 1: console.log("Thứ Hi");
@@ -96,6 +97,7 @@ switch (ngay) {
     default:
       console.log("Không hợp lệ");
   }
+console.log("");
 
 //Bài 9:
 let tuoi = Number(prompt("Nhập tuổi:"));
@@ -115,6 +117,7 @@ if (vaitro === "admin") {
       console.log("Vai trò không hợp lệ");
     }
   }
+console.log("");
 
   //Bài 10:
   let loai = prompt("Nhập đơn vị nhiệt độ (celsius hoặc fahrenheit)");
@@ -126,14 +129,14 @@ if (vaitro === "admin") {
       } else {
         console.log("Giá trị Celsius không hợp lệ (phải > -273)");
       }
-      
+      break;
     case "fahrenheit":
       if (tem > -459) {
         console.log(((tem - 32) * 5 / 9) + " Celsius");
       } else {
         console.log("Giá trị Fahrenheit không hợp lệ (phải > -459)");
       }
-      
+      break;
     default:
       console.log("Đơn vị không hợp lệ, hãy nhập 'celsius' hoặc 'fahrenheit'");
   }
